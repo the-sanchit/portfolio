@@ -861,7 +861,7 @@ section {
 }
 .certifications .icon-box, .services .icon-box {
   text-align: center;
-  padding: 50px 20px 60px 20px;
+  padding: 40px 20px 50px 20px;
   transition: all ease-in-out 0.4s;
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(10px);
@@ -871,6 +871,11 @@ section {
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
   position: relative;
   z-index: 1;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 .certifications .icon-box .icon, .services .icon-box .icon {
   margin: 0 auto;
@@ -886,9 +891,11 @@ section {
   border: 2px solid rgba(255, 255, 255, 0.12);
 }
 .certifications .icon-box .icon i, .services .icon-box .icon i {
-  font-size: 42px;
+  font-size: 38px;
   transition: 0.5s;
   position: relative;
+  display: inline-block;
+  line-height: 1;
 }
 .certifications .icon-box .icon svg, .services .icon-box .icon svg {
   position: absolute;
@@ -902,8 +909,10 @@ section {
 .certifications .icon-box h4, .services .icon-box h4 {
   font-weight: 600;
   margin: 16px 0 10px 0;
-  font-size: 20px;
+  font-size: 17px;
   color: #fff;
+  line-height: 1.4;
+  max-width: 100%;
 }
 .certifications .icon-box h4 a, .services .icon-box h4 a {
   color: #fff;
