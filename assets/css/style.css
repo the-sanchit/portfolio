@@ -711,25 +711,59 @@ section {
 .achievements .achievement-item:hover {
   box-shadow: 0px 0 35px 0 rgba(0, 0, 0, 0.08);
 }
+.certifications {
+  background: linear-gradient(135deg, #0a1929 0%, #1a3a5c 50%, #0a1929 100%);
+  position: relative;
+  overflow: hidden;
+}
+.certifications::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(71, 174, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(255, 167, 110, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 20%, rgba(232, 3, 104, 0.04) 0%, transparent 50%);
+  pointer-events: none;
+}
+.certifications .section-title h2,
+.certifications .section-title p {
+  color: #fff;
+}
+.certifications .section-title h2::after {
+  background: #4ea8ff;
+}
 .certifications .icon-box, .services .icon-box {
   text-align: center;
-  padding: 70px 20px 80px 20px;
-  transition: all ease-in-out 0.3s;
-  background: #fff;
-  box-shadow: 0px 5px 90px 0px rgba(110, 123, 131, 0.05);
+  padding: 50px 20px 60px 20px;
+  transition: all ease-in-out 0.4s;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 1;
 }
 .certifications .icon-box .icon, .services .icon-box .icon {
   margin: 0 auto;
-  width: 100px;
-  height: 100px;
+  width: 90px;
+  height: 90px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: ease-in-out 0.3s;
+  transition: ease-in-out 0.4s;
   position: relative;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.12);
 }
 .certifications .icon-box .icon i, .services .icon-box .icon i {
-  font-size: 48px;
+  font-size: 42px;
   transition: 0.5s;
   position: relative;
 }
@@ -744,27 +778,40 @@ section {
 }
 .certifications .icon-box h4, .services .icon-box h4 {
   font-weight: 600;
-  margin: 10px 0 15px 0;
-  font-size: 22px;
+  margin: 16px 0 10px 0;
+  font-size: 20px;
+  color: #fff;
 }
 .certifications .icon-box h4 a, .services .icon-box h4 a {
-  color: #45505b;
+  color: #fff;
   transition: ease-in-out 0.3s;
 }
 .certifications .icon-box p, .services .icon-box p {
   line-height: 24px;
   font-size: 14px;
   margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.7);
 }
 .certifications .icon-box:hover, .services .icon-box:hover {
-  border-color: #fff;
-  box-shadow: 0px 0 35px 0 rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.3);
+  transform: translateY(-8px);
+}
+.certifications .icon-box:hover .icon {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
 }
 .certifications .iconbox-blue i, .services .iconbox-blue i {
   color: #47aeff;
 }
 .certifications .iconbox-blue:hover .icon i, .services .iconbox-blue:hover .icon i {
   color: #fff;
+}
+.certifications .iconbox-blue:hover .icon, .services .iconbox-blue:hover .icon {
+  background: rgba(71, 174, 255, 0.2);
+  border-color: #47aeff;
 }
 .certifications .iconbox-blue:hover .icon path, .services .iconbox-blue:hover .icon path {
   fill: #47aeff;
@@ -775,6 +822,10 @@ section {
 .certifications .iconbox-orange:hover .icon i, .services .iconbox-orange:hover .icon i {
   color: #fff;
 }
+.certifications .iconbox-orange:hover .icon, .services .iconbox-orange:hover .icon {
+  background: rgba(255, 167, 110, 0.2);
+  border-color: #ffa76e;
+}
 .certifications .iconbox-orange:hover .icon path, .services .iconbox-orange:hover .icon path {
   fill: #ffa76e;
 }
@@ -783,6 +834,10 @@ section {
 }
 .certifications .iconbox-pink:hover .icon i, .services .iconbox-pink:hover .icon i {
   color: #fff;
+}
+.certifications .iconbox-pink:hover .icon, .services .iconbox-pink:hover .icon {
+  background: rgba(232, 3, 104, 0.2);
+  border-color: #e80368;
 }
 .certifications .iconbox-pink:hover .icon path, .services .iconbox-pink:hover .icon path {
   fill: #e80368;
@@ -793,6 +848,10 @@ section {
 .certifications .iconbox-yellow:hover .icon i, .services .iconbox-yellow:hover .icon i {
   color: #fff;
 }
+.certifications .iconbox-yellow:hover .icon, .services .iconbox-yellow:hover .icon {
+  background: rgba(255, 187, 44, 0.2);
+  border-color: #ffbb2c;
+}
 .certifications .iconbox-yellow:hover .icon path, .services .iconbox-yellow:hover .icon path {
   fill: #ffbb2c;
 }
@@ -801,6 +860,10 @@ section {
 }
 .certifications .iconbox-red:hover .icon i, .services .iconbox-red:hover .icon i {
   color: #fff;
+}
+.certifications .iconbox-red:hover .icon, .services .iconbox-red:hover .icon {
+  background: rgba(255, 88, 40, 0.2);
+  border-color: #ff5828;
 }
 .certifications .iconbox-red:hover .icon path, .services .iconbox-red:hover .icon path {
   fill: #ff5828;
@@ -1336,12 +1399,6 @@ section {
 /*--------------------------------------------------------------
 # Enhanced Hover Effects for Cards
 --------------------------------------------------------------*/
-.certifications .icon-box:hover,
-.services .icon-box:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
-}
-
 .facts .count-box:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
