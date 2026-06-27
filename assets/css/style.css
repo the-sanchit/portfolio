@@ -68,7 +68,7 @@ h1, h2, h3, h4, h5, h6 {
   bottom: 0;
   z-index: 9999;
   overflow: hidden;
-  background: #fff;
+  background: #0a1929;
 }
 
 #preloader:before {
@@ -354,10 +354,25 @@ section {
 /*--------------------------------------------------------------
 # About
 --------------------------------------------------------------*/
+#about {
+  background: linear-gradient(135deg, #0f1f2d 0%, #1a2d42 50%, #0f1f2d 100%);
+  position: relative;
+}
+#about .section-title h2,
+#about .section-title p {
+  color: #fff;
+}
+#about .section-title h2::after {
+  background: #4ea8ff;
+}
+#about .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .about .content h3 {
   font-weight: 700;
   font-size: 26px;
-  color: #728394;
+  color: #b0cce8;
+  margin-top: 0;
 }
 .about .content ul {
   list-style: none;
@@ -367,30 +382,58 @@ section {
   margin-bottom: 20px;
   display: flex;
   align-items: center;
+  color: rgba(255,255,255,0.85);
 }
 .about .content ul strong {
   margin-right: 10px;
+  color: #b0cce8;
 }
 .about .content ul i {
   font-size: 16px;
   margin-right: 5px;
-  color: #0563bb;
+  color: #4ea8ff;
   line-height: 0;
 }
 .about .content p:last-child {
   margin-bottom: 0;
+  color: rgba(255,255,255,0.75);
+}
+.about .content p.fst-italic {
+  color: rgba(255,255,255,0.7);
+}
+.about .content h3 {
+  margin-top: 0;
 }
 
 /*--------------------------------------------------------------
 # Facts
 --------------------------------------------------------------*/
+#facts {
+  background: linear-gradient(135deg, #0e1b2a 0%, #16273b 50%, #0e1b2a 100%);
+  position: relative;
+}
+#facts .section-title h2,
+#facts .section-title p {
+  color: #fff;
+}
+#facts .section-title h2::after {
+  background: #4ea8ff;
+}
+#facts .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .facts .count-box {
   padding: 30px 30px 25px 30px;
   margin-top: 30px;
   width: 100%;
   position: relative;
   text-align: center;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  transition: all 0.3s ease;
 }
 .facts .count-box i {
   position: absolute;
@@ -398,7 +441,7 @@ section {
   left: 50%;
   transform: translateX(-50%);
   font-size: 24px;
-  background: #0563bb;
+  background: #4ea8ff;
   color: #fff;
   border-radius: 50px;
   display: inline-flex;
@@ -406,23 +449,39 @@ section {
   justify-content: center;
   width: 48px;
   height: 48px;
+  box-shadow: 0 4px 12px rgba(78, 168, 255, 0.3);
 }
 .facts .count-box span {
   font-size: 36px;
   display: block;
   font-weight: 600;
-  color: #011426;
+  color: #fff;
 }
 .facts .count-box p {
   padding: 0;
   margin: 0;
   font-family: "Raleway", sans-serif;
   font-size: 14px;
+  color: rgba(255,255,255,0.7);
 }
 
 /*--------------------------------------------------------------
-# Akills
+# Skills
 --------------------------------------------------------------*/
+#skills {
+  background: linear-gradient(135deg, #0c1624 0%, #132337 50%, #0c1624 100%);
+  position: relative;
+}
+#skills .section-title h2,
+#skills .section-title p {
+  color: #fff;
+}
+#skills .section-title h2::after {
+  background: #4ea8ff;
+}
+#skills .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .skills .progress {
   height: 60px;
   display: block;
@@ -436,36 +495,53 @@ section {
   display: block;
   font-weight: 600;
   font-family: "Poppins", sans-serif;
-  color: #45505b;
+  color: #b0cce8;
 }
 .skills .progress .skill .val {
   float: right;
   font-style: normal;
+  color: #4ea8ff;
 }
 .skills .progress-bar-wrap {
-  background: #f2f3f5;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
 }
 .skills .progress-bar {
   width: 1px;
-  height: 10px;
+  height: 12px;
   transition: 0.9s;
-  background-color: #0563bb;
+  background: linear-gradient(90deg, #0563bb, #4ea8ff);
+  border-radius: 10px;
 }
 
 /*--------------------------------------------------------------
 # Resume
 --------------------------------------------------------------*/
+#resume {
+  background: linear-gradient(135deg, #0f1f2d 0%, #1a2d42 50%, #0f1f2d 100%);
+  position: relative;
+}
+#resume .section-title h2,
+#resume .section-title p {
+  color: #fff;
+}
+#resume .section-title h2::after {
+  background: #4ea8ff;
+}
+#resume .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .resume .resume-title {
   font-size: 26px;
   font-weight: 700;
   margin-top: 20px;
   margin-bottom: 20px;
-  color: #45505b;
+  color: #b0cce8;
 }
 .resume .resume-item {
   padding: 0 0 20px 20px;
   margin-top: -2px;
-  border-left: 2px solid #0563bb;
+  border-left: 2px solid #4ea8ff;
   position: relative;
 }
 .resume .resume-item h4 {
@@ -474,22 +550,28 @@ section {
   font-weight: 600;
   text-transform: uppercase;
   font-family: "Poppins", sans-serif;
-  color: #0563bb;
+  color: #4ea8ff;
   margin-bottom: 10px;
 }
 .resume .resume-item h5 {
   font-size: 16px;
-  background: #f7f8f9;
+  background: rgba(78, 168, 255, 0.15);
+  color: #b0cce8;
   padding: 5px 15px;
   display: inline-block;
   font-weight: 600;
   margin-bottom: 10px;
+  border-radius: 50px;
 }
 .resume .resume-item ul {
   padding-left: 20px;
 }
 .resume .resume-item ul li {
   padding-bottom: 10px;
+  color: rgba(255,255,255,0.75);
+}
+.resume .resume-item p {
+  color: rgba(255,255,255,0.7);
 }
 .resume .resume-item:last-child {
   padding-bottom: 0;
@@ -502,13 +584,27 @@ section {
   border-radius: 50px;
   left: -9px;
   top: 0;
-  background: #fff;
-  border: 2px solid #0563bb;
+  background: #0f1f2d;
+  border: 3px solid #4ea8ff;
 }
 
 /*--------------------------------------------------------------
-# Portfolio
+# Portfolio (Projects)
 --------------------------------------------------------------*/
+#portfolio {
+  background: linear-gradient(135deg, #0c1624 0%, #132337 50%, #0c1624 100%);
+  position: relative;
+}
+#portfolio .section-title h2,
+#portfolio .section-title p {
+  color: #fff;
+}
+#portfolio .section-title h2::after {
+  background: #4ea8ff;
+}
+#portfolio .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .portfolio .portfolio-item {
   margin-bottom: 30px;
 }
@@ -517,9 +613,12 @@ section {
   margin: 0 auto 25px auto;
   list-style: none;
   text-align: center;
-  background: #fff;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border-radius: 50px;
   padding: 2px 15px;
+  border: 1px solid rgba(255,255,255,0.08);
 }
 .portfolio #portfolio-flters li {
   cursor: pointer;
@@ -529,12 +628,12 @@ section {
   font-weight: 600;
   line-height: 1;
   text-transform: uppercase;
-  color: #272829;
+  color: rgba(255,255,255,0.7);
   margin-bottom: 5px;
   transition: all 0.3s ease-in-out;
 }
 .portfolio #portfolio-flters li:hover, .portfolio #portfolio-flters li.filter-active {
-  color: #0563bb;
+  color: #4ea8ff;
 }
 .portfolio #portfolio-flters li:last-child {
   margin-right: 0;
@@ -701,15 +800,39 @@ section {
 /*--------------------------------------------------------------
 # Certifications
 --------------------------------------------------------------*/
+#achievements {
+  background: linear-gradient(135deg, #0e1b2a 0%, #16273b 50%, #0e1b2a 100%);
+  position: relative;
+}
+#achievements .section-title h2,
+#achievements .section-title p {
+  color: #fff;
+}
+#achievements .section-title h2::after {
+  background: #4ea8ff;
+}
+#achievements .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .achievements .achievement-item {
   padding: 60px 20px;
-  background: #fff;
-  box-shadow: 0px 5px 90px 0px rgba(110, 123, 131, 0.05);
-  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
   transition: all ease-in-out 0.3s;
 }
+.achievements .achievement-item h3 {
+  color: #fff;
+}
+.achievements .achievement-item p {
+  color: rgba(255,255,255,0.7);
+}
 .achievements .achievement-item:hover {
-  box-shadow: 0px 0 35px 0 rgba(0, 0, 0, 0.08);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.1);
 }
 .certifications {
   background: linear-gradient(135deg, #0a1929 0%, #1a3a5c 50%, #0a1929 100%);
@@ -949,17 +1072,36 @@ section {
 /*--------------------------------------------------------------
 # Contact
 --------------------------------------------------------------*/
+#contact {
+  background: linear-gradient(135deg, #0c1624 0%, #132337 50%, #0c1624 100%);
+  position: relative;
+}
+#contact .section-title h2,
+#contact .section-title p {
+  color: #fff;
+}
+#contact .section-title h2::after {
+  background: #4ea8ff;
+}
+#contact .section-title h2::before {
+  background: rgba(255,255,255,0.15);
+}
 .contact .info {
   width: 100%;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
 }
 .contact .info i {
   font-size: 20px;
-  color: #0563bb;
+  color: #4ea8ff;
   float: left;
   width: 44px;
   height: 44px;
-  background: #eef7ff;
+  background: rgba(78, 168, 255, 0.15);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -971,13 +1113,13 @@ section {
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 5px;
-  color: #45505b;
+  color: #b0cce8;
 }
 .contact .info p {
   padding: 0 0 0 60px;
   margin-bottom: 0;
   font-size: 14px;
-  color: #728394;
+  color: rgba(255,255,255,0.7);
 }
 .contact .info .email, .contact .info .phone {
   margin-top: 40px;
@@ -988,7 +1130,12 @@ section {
 }
 .contact .php-email-form {
   width: 100%;
-  background: #fff;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
 }
 .contact .php-email-form .form-group {
   padding-bottom: 8px;
@@ -1031,9 +1178,22 @@ section {
   animation: animate-loading 1s linear infinite;
 }
 .contact .php-email-form input, .contact .php-email-form textarea {
-  border-radius: 4px;
+  border-radius: 8px;
   box-shadow: none;
   font-size: 14px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #fff;
+}
+.contact .php-email-form input:focus, .contact .php-email-form textarea:focus {
+  background: rgba(255,255,255,0.12);
+  border-color: #4ea8ff;
+  color: #fff;
+  box-shadow: 0 0 0 2px rgba(78, 168, 255, 0.15);
+  outline: none;
+}
+.contact .php-email-form input::placeholder, .contact .php-email-form textarea::placeholder {
+  color: rgba(255,255,255,0.4);
 }
 .contact .php-email-form input {
   height: 44px;
@@ -1073,8 +1233,8 @@ section {
 # Footer
 --------------------------------------------------------------*/
 #footer {
-  background: #f7f8f9;
-  color: #45505b;
+  background: linear-gradient(135deg, #060d14 0%, #0a1628 50%, #060d14 100%);
+  color: rgba(255,255,255,0.7);
   font-size: 14px;
   text-align: center;
   padding: 30px 0;
@@ -1120,6 +1280,94 @@ section {
 }
 #footer .credits {
   font-size: 13px;
+}
+
+/*--------------------------------------------------------------
+# General Animations
+--------------------------------------------------------------*/
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(78, 168, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(78, 168, 255, 0);
+  }
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+section {
+  position: relative;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.count-box:hover i {
+  animation: pulseGlow 1.5s infinite;
+}
+
+.certifications .icon-box .icon i {
+  animation: float 3s ease-in-out infinite;
+}
+.certifications .icon-box .iconbox-orange .icon i {
+  animation-delay: 0.3s;
+}
+.certifications .icon-box .iconbox-pink .icon i {
+  animation-delay: 0.6s;
+}
+.certifications .icon-box .iconbox-yellow .icon i {
+  animation-delay: 0.9s;
+}
+.certifications .icon-box .iconbox-red .icon i {
+  animation-delay: 1.2s;
+}
+
+/* Background floating pattern for all dark sections */
+#about::before,
+#facts::before,
+#skills::before,
+#resume::before,
+#portfolio::before,
+#achievements::before,
+#contact::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(circle at 15% 30%, rgba(78, 168, 255, 0.04) 0%, transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(78, 168, 255, 0.03) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
 }
 
 /*--------------------------------------------------------------
@@ -1375,6 +1623,29 @@ section {
 }
 
 /*--------------------------------------------------------------
+# About Image
+--------------------------------------------------------------*/
+.about-img-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(78, 168, 255, 0.2);
+  transition: all 0.4s ease;
+  max-width: 320px;
+  margin: 0 auto;
+}
+.about-img-wrapper:hover {
+  transform: scale(1.02);
+  border-color: rgba(78, 168, 255, 0.5);
+  box-shadow: 0 12px 48px rgba(78, 168, 255, 0.2);
+}
+.about-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*--------------------------------------------------------------
 # Enhanced Back-to-Top Button
 --------------------------------------------------------------*/
 .back-to-top {
@@ -1413,45 +1684,104 @@ section {
 /*--------------------------------------------------------------
 # Responsive Adjustments for New Elements
 --------------------------------------------------------------*/
+@media (max-width: 991px) {
+  #hero h1 {
+    font-size: 48px;
+    line-height: 56px;
+  }
+  #hero p {
+    font-size: 22px;
+  }
+  section {
+    padding: 40px 0;
+  }
+  .about-img-wrapper {
+    max-width: 260px;
+    margin-bottom: 30px;
+  }
+  .certifications .icon-box {
+    padding: 40px 15px 50px 15px;
+  }
+}
+
 @media (max-width: 768px) {
+  #hero {
+    padding: 0 20px;
+  }
+  #hero h1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  #hero p {
+    font-size: 18px;
+  }
   .hero-btns {
     margin-top: 20px;
   }
-
   .btn-resume {
     padding: 10px 24px;
     font-size: 14px;
   }
-
   .project-card-header h3 {
     font-size: 20px;
   }
-
   .about-tech-badge {
     font-size: 12px;
     padding: 5px 12px;
   }
+  .section-title h2 {
+    font-size: 26px;
+  }
+  .resume .resume-item h4 {
+    font-size: 16px;
+  }
+  .facts .count-box {
+    padding: 25px 20px 20px 20px;
+  }
+  .facts .count-box span {
+    font-size: 28px;
+  }
+  .contact .info,
+  .contact .php-email-form {
+    padding: 16px;
+  }
 }
 
 @media (max-width: 576px) {
+  #hero h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  #hero p {
+    font-size: 16px;
+  }
+  .btn-resume {
+    font-size: 13px;
+    padding: 8px 20px;
+  }
   .tech-badges {
     gap: 6px;
   }
-
   .tech-badge {
     font-size: 11px;
     padding: 3px 10px;
   }
-
   .project-card-header {
     padding: 20px 20px 0 20px;
   }
-
   .project-card-body {
     padding: 12px 20px;
   }
-
   .project-card-footer {
     padding: 12px 20px 20px 20px;
+  }
+  .section-title h2 {
+    font-size: 22px;
+  }
+  .about-img-wrapper {
+    max-width: 200px;
+  }
+  .about .content h3 {
+    font-size: 20px;
   }
 }
