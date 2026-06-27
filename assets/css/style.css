@@ -1058,3 +1058,343 @@ section {
 #footer .credits {
   font-size: 13px;
 }
+
+/*--------------------------------------------------------------
+# Hero Section Enhancements - Particle Grid Overlay
+--------------------------------------------------------------*/
+#hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(circle, rgba(78, 168, 255, 0.15) 1px, transparent 1px),
+    radial-gradient(circle, rgba(78, 168, 255, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px, 80px 80px;
+  background-position: 0 0, 20px 20px;
+  pointer-events: none;
+  z-index: 1;
+  animation: heroParticleDrift 20s linear infinite;
+}
+
+@keyframes heroParticleDrift {
+  0% {
+    background-position: 0 0, 20px 20px;
+  }
+  100% {
+    background-position: 40px 40px, 60px 60px;
+  }
+}
+
+#hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/*--------------------------------------------------------------
+# Hero Resume Button
+--------------------------------------------------------------*/
+.hero-btns {
+  margin-top: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.btn-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 30px;
+  background: transparent;
+  color: #fff;
+  border: 2px solid #4ea8ff;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.btn-resume i {
+  font-size: 20px;
+}
+
+.btn-resume:hover {
+  background: #4ea8ff;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(78, 168, 255, 0.3);
+}
+
+/*--------------------------------------------------------------
+# Gradient Section Dividers
+--------------------------------------------------------------*/
+.section-divider {
+  position: relative;
+}
+
+.section-divider::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 15%;
+  width: 70%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #0563bb, #4ea8ff, #0563bb, transparent);
+  opacity: 0.4;
+}
+
+/*--------------------------------------------------------------
+# About Section - Tech Badges
+--------------------------------------------------------------*/
+.about-tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.about-tech-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: linear-gradient(135deg, #eef7ff, #e0f0ff);
+  color: #0563bb;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  border: 1px solid rgba(5, 99, 187, 0.15);
+  transition: all 0.3s ease;
+}
+
+.about-tech-badge i {
+  font-size: 16px;
+}
+
+.about-tech-badge:hover {
+  background: linear-gradient(135deg, #0563bb, #0678e3);
+  color: #fff;
+  border-color: #0563bb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(5, 99, 187, 0.2);
+}
+
+/*--------------------------------------------------------------
+# Project Cards (Portfolio Section)
+--------------------------------------------------------------*/
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(5, 99, 187, 0.12);
+  border-color: rgba(5, 99, 187, 0.15);
+}
+
+.project-card-header {
+  padding: 24px 24px 0 24px;
+}
+
+.project-card-header h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0563bb;
+  margin: 0 0 4px 0;
+  font-family: "Raleway", sans-serif;
+}
+
+.project-subtitle {
+  font-size: 14px;
+  color: #728394;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.project-card-body {
+  padding: 16px 24px;
+  flex: 1;
+}
+
+.project-card-body p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 0 16px 0;
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+.tech-badge:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.badge-node {
+  background: #333;
+  color: #fff;
+}
+
+.badge-express {
+  background: #000;
+  color: #fff;
+}
+
+.badge-mongodb {
+  background: #47A248;
+  color: #fff;
+}
+
+.badge-jwt {
+  background: #d63aff;
+  color: #fff;
+}
+
+.project-card-footer {
+  padding: 16px 24px 24px 24px;
+}
+
+.project-github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  background: #0563bb;
+  color: #fff;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.project-github-btn i {
+  font-size: 18px;
+}
+
+.project-github-btn:hover {
+  background: #0678e3;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(5, 99, 187, 0.3);
+}
+
+/*--------------------------------------------------------------
+# Enhanced Back-to-Top Button
+--------------------------------------------------------------*/
+.back-to-top {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #0563bb, #0678e3);
+  box-shadow: 0 4px 15px rgba(5, 99, 187, 0.3);
+  right: 20px;
+  bottom: 20px;
+}
+
+.back-to-top i {
+  font-size: 30px;
+}
+
+.back-to-top:hover {
+  background: linear-gradient(135deg, #0678e3, #0563bb);
+  box-shadow: 0 6px 20px rgba(5, 99, 187, 0.4);
+  transform: scale(1.1);
+}
+
+/*--------------------------------------------------------------
+# Enhanced Hover Effects for Cards
+--------------------------------------------------------------*/
+.certifications .icon-box:hover,
+.services .icon-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.facts .count-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.achievements .achievement-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+/*--------------------------------------------------------------
+# Responsive Adjustments for New Elements
+--------------------------------------------------------------*/
+@media (max-width: 768px) {
+  .hero-btns {
+    margin-top: 20px;
+  }
+
+  .btn-resume {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .project-card-header h3 {
+    font-size: 20px;
+  }
+
+  .about-tech-badge {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .tech-badges {
+    gap: 6px;
+  }
+
+  .tech-badge {
+    font-size: 11px;
+    padding: 3px 10px;
+  }
+
+  .project-card-header {
+    padding: 20px 20px 0 20px;
+  }
+
+  .project-card-body {
+    padding: 12px 20px;
+  }
+
+  .project-card-footer {
+    padding: 12px 20px 20px 20px;
+  }
+}

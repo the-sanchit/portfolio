@@ -67,13 +67,16 @@
         <a href="https://linkedin.com/in/thesanchit-agrawal" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
         <a href="mailto:thesanchitagrawal@gmail.com" class="email"><i class="bx bx-envelope"></i></a>
       </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-resume scrollto"><i class="bx bx-download"></i> Download Resume</a>
+      </div>
     </div>
   </section><!-- End Hero -->
 
   <main id="main">
 
     <!-- ======= About Section ======= -->
-    <section id="about" class="about">
+    <section id="about" class="about section-divider">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
@@ -113,6 +116,16 @@
               My expertise spans Java, Node.js, Spring Boot, and database management. I enjoy tackling challenging problems 
               and continuously expanding my knowledge through hands-on projects and certifications.
             </p>
+            <div class="about-tech-badges">
+              <span class="about-tech-badge"><i class="bx bxl-java"></i> Java</span>
+              <span class="about-tech-badge"><i class="bx bxl-nodejs"></i> Node.js</span>
+              <span class="about-tech-badge"><i class="bx bxl-spring-boot"></i> Spring Boot</span>
+              <span class="about-tech-badge"><i class="bx bxl-javascript"></i> JavaScript</span>
+              <span class="about-tech-badge"><i class="bx bxs-data"></i> MongoDB</span>
+              <span class="about-tech-badge"><i class="bx bxs-data"></i> MySQL</span>
+              <span class="about-tech-badge"><i class="bx bxl-git"></i> Git</span>
+              <span class="about-tech-badge"><i class="bx bxl-github"></i> GitHub</span>
+            </div>
           </div>
         </div>
 
@@ -248,7 +261,7 @@
     </section><!-- End Skills Section -->
 
     <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
+    <section id="resume" class="resume section-divider">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
@@ -338,41 +351,43 @@
         </div>
 
         <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-backend">Backend</li>
-              <li data-filter=".filter-api">API</li>
-            </ul>
-          </div>
-        </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-backend filter-api">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>MoneyLoop</h4>
-                <p>Budget Management System</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="MoneyLoop - Budget Management System"><i class="bx bx-plus"></i></a>
-                  <a href="https://github.com/the-sanchit" target="_blank" class="portfolio-details-lightbox" title="View on GitHub"><i class="bx bxl-github"></i></a>
+          <div class="col-lg-6 col-md-6">
+            <div class="project-card">
+              <div class="project-card-header">
+                <h3>MoneyLoop</h3>
+                <p class="project-subtitle">Budget Management System</p>
+              </div>
+              <div class="project-card-body">
+                <p>Developed a backend-driven budget management system for tracking expenses and income. Designed RESTful APIs using Node.js and Express.js with authentication and secure data handling. Integrated MongoDB for efficient data storage and retrieval.</p>
+                <div class="tech-badges">
+                  <span class="tech-badge badge-node">Node.js</span>
+                  <span class="tech-badge badge-express">Express.js</span>
+                  <span class="tech-badge badge-mongodb">MongoDB</span>
                 </div>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/the-sanchit/MoneyLoop" target="_blank" class="project-github-btn"><i class="bx bxl-github"></i> View on GitHub</a>
               </div>
             </div>
           </div>
 
-          <div class="col-lg-4 col-md-6 portfolio-item filter-backend filter-api">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>PrivateSpace</h4>
-                <p>Secure Backend Application</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="PrivateSpace - Secure Backend Application"><i class="bx bx-plus"></i></a>
-                  <a href="https://github.com/the-sanchit" target="_blank" class="portfolio-details-lightbox" title="View on GitHub"><i class="bx bxl-github"></i></a>
+          <div class="col-lg-6 col-md-6">
+            <div class="project-card">
+              <div class="project-card-header">
+                <h3>PrivateSpace</h3>
+                <p class="project-subtitle">Secure Backend Application</p>
+              </div>
+              <div class="project-card-body">
+                <p>Built a secure backend application for managing private user data with authentication and authorization. Designed modular API architecture using middleware and routing with robust validation and error handling.</p>
+                <div class="tech-badges">
+                  <span class="tech-badge badge-node">Node.js</span>
+                  <span class="tech-badge badge-express">Express.js</span>
+                  <span class="tech-badge badge-jwt">JWT</span>
                 </div>
+              </div>
+              <div class="project-card-footer">
+                <a href="https://github.com/the-sanchit/PrivateSpace" target="_blank" class="project-github-btn"><i class="bx bxl-github"></i> View on GitHub</a>
               </div>
             </div>
           </div>
@@ -383,7 +398,7 @@
     </section><!-- End Portfolio Section -->
 
     <!-- ======= Certifications Section ======= -->
-    <section id="certifications" class="certifications">
+    <section id="certifications" class="certifications section-divider">
       <div class="container" data-aos="fade-up">
 
         <div class="section-title">
