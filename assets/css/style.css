@@ -834,6 +834,32 @@ section {
   transform: translateY(-5px);
   background: rgba(255, 255, 255, 0.1);
 }
+.achievement-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.achievement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  background: rgba(255, 167, 110, 0.12);
+  border: 1px solid rgba(255, 167, 110, 0.25);
+  border-radius: 24px;
+  color: #ffa76e;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.achievement-badge:hover {
+  background: rgba(255, 167, 110, 0.25);
+  border-color: #ffa76e;
+  color: #fff;
+  transform: translateY(-2px);
+}
 .certifications {
   background: linear-gradient(135deg, #0a1929 0%, #1a3a5c 50%, #0a1929 100%);
   position: relative;
@@ -1008,6 +1034,25 @@ section {
 }
 .services .iconbox-teal:hover .icon path {
   fill: #11dbcf;
+}
+
+.cert-verify {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 16px;
+  background: rgba(255, 167, 110, 0.15);
+  border: 1px solid rgba(255, 167, 110, 0.3);
+  border-radius: 20px;
+  color: #ffa76e;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+.cert-verify:hover {
+  background: rgba(255, 167, 110, 0.25);
+  border-color: #ffa76e;
+  color: #fff;
 }
 
 /*--------------------------------------------------------------
@@ -1598,6 +1643,10 @@ html {
 
 .badge-jwt {
   background: #d63aff;
+  color: #fff;
+}
+.badge-rest {
+  background: #10b981;
   color: #fff;
 }
 

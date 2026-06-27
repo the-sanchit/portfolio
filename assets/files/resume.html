@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanchit Agrawal - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: #f5f7fa;
+      color: #1a1a2e;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .resume-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      padding: 50px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 3px solid #2563eb;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+    .header-left h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .header-left .title {
+      font-size: 18px;
+      color: #2563eb;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+    .header-right {
+      text-align: right;
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.8;
+    }
+    .header-right a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .section {
+      margin-bottom: 24px;
+    }
+    .section h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+    .summary {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.7;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .entry {
+      margin-bottom: 20px;
+    }
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+    .entry h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .entry .subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: #2563eb;
+    }
+    .entry .date {
+      font-size: 13px;
+      color: #64748b;
+      margin: 2px 0 8px;
+    }
+    .entry ul {
+      list-style: none;
+      padding: 0;
+    }
+    .entry ul li {
+      font-size: 14px;
+      color: #334155;
+      padding-left: 16px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+    .entry ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #2563eb;
+      font-weight: 700;
+    }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skills-grid span {
+      background: #eef2ff;
+      color: #1e40af;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .badge {
+      display: inline-block;
+      background: #f0fdf4;
+      color: #166534;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .resume-container { box-shadow: none; border-radius: 0; padding: 30px; }
+    }
+    @media (max-width: 768px) {
+      .resume-container { padding: 24px; }
+      .header { flex-direction: column; gap: 12px; }
+      .header-right { text-align: left; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <div class="header">
+      <div class="header-left">
+        <h1>Sanchit Agrawal</h1>
+        <div class="title">Full Stack Developer</div>
+      </div>
+      <div class="header-right">
+        Firozabad, Uttar Pradesh<br>
+        <a href="tel:+919897057546">+91 98970 57546</a><br>
+        <a href="mailto:thesanchitagrawal@gmail.com">thesanchitagrawal@gmail.com</a><br>
+        <a href="https://github.com/the-sanchit">github.com/the-sanchit</a><br>
+        <a href="https://linkedin.com/in/thesanchit-agrawal">linkedin.com/in/thesanchit-agrawal</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Professional Summary</h2>
+      <p class="summary">Seeking a software developer role where I can apply my backend development skills in Java and Node.js, along with problem-solving abilities, to build scalable and efficient applications. Passionate about backend architecture, REST APIs, and data structures &amp; algorithms.</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="section">
+          <h2>Education</h2>
+          <div class="entry">
+            <h3>B.Tech in Computer Science</h3>
+            <div class="subtitle">G.L.A University, Mathura</div>
+            <div class="date">Aug 2023 – May 2027 | CGPA: 7.07/10</div>
+            <ul>
+              <li>Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems, Software Engineering</li>
+            </ul>
+          </div>
+          <div class="entry">
+            <h3>Intermediate (Class 12)</h3>
+            <div class="subtitle">Young Scholars' Academy, Firozabad</div>
+            <div class="date">2023 | Percentage: 71%</div>
+          </div>
+          <div class="entry">
+            <h3>High School (Class 10)</h3>
+            <div class="subtitle">Young Scholars' Academy, Firozabad</div>
+            <div class="date">2021 | Percentage: 79.8%</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <span>Java</span>
+            <span>Node.js</span>
+            <span>Spring Boot</span>
+            <span>JavaScript</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>MySQL</span>
+            <span>REST API</span>
+            <span>JWT</span>
+            <span>Git &amp; GitHub</span>
+            <span>HTML/CSS</span>
+            <span>Bootstrap</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="section">
+          <h2>Industrial Training</h2>
+          <div class="entry">
+            <h3>Trainee Developer</h3>
+            <div class="subtitle">KVCH Pvt. Ltd, Noida</div>
+            <div class="date">June 2025 – July 2025</div>
+            <ul>
+              <li>Built and integrated REST APIs using Spring Boot and MySQL</li>
+              <li>Optimized database queries to improve performance</li>
+              <li>Tested and debugged APIs using Postman</li>
+              <li>Collaborated using Git with Agile (Scrum) practices</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Projects</h2>
+          <div class="entry">
+            <h3>MoneyLoop <span class="badge">Node.js</span></h3>
+            <div class="subtitle">Budget Management System</div>
+            <div class="date">Jan 2026 – Feb 2026</div>
+            <ul>
+              <li>RESTful APIs with Node.js, Express.js, JWT authentication</li>
+              <li>MongoDB for data storage with validation &amp; error handling</li>
+              <li>Secure expense &amp; income tracking backend</li>
+            </ul>
+          </div>
+          <div class="entry">
+            <h3>PrivateSpace <span class="badge">Node.js</span></h3>
+            <div class="subtitle">Secure Backend Application</div>
+            <div class="date">Mar 2026 – Apr 2026</div>
+            <ul>
+              <li>Modular API architecture with middleware and routing</li>
+              <li>Authentication, authorization, and data validation</li>
+              <li>Secure private user data management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Certifications</h2>
+      <div class="entry">
+        <ul>
+          <li>Problem Solving (Intermediate) – HackerRank, Apr 2026</li>
+          <li>Java (Basic) – HackerRank, Apr 2026</li>
+          <li>Full Stack Development Using Java – KVCH, Jul 2025</li>
+          <li>HTML5, CSS3, JavaScript, Bootstrap 4 – Infosys Springboard, Nov 2025</li>
+          <li>Leadership and Team Effectiveness – SWAYAM MHRD, May 2026</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Achievements</h2>
+      <div class="entry">
+        <ul>
+          <li>Solved 200+ problems on LeetCode (Arrays, Recursion, DSA)</li>
+          <li>5 Star in Problem Solving on HackerRank</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
